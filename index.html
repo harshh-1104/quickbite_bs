@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QuickBite delivers fresh, delicious food from your favourite categories straight to your door.">
+  <title>QuickBite | Fresh Food. Fast Delivery.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar text-center py-2 px-3">
+    <div class="container">
+      <i class="bi bi-bicycle me-2" aria-hidden="true"></i>
+      Free delivery on orders above <strong>₹499</strong>
+    </div>
+  </div>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="QuickBite home">
+          <span class="brand-mark"><i class="bi bi-fork-knife" aria-hidden="true"></i></span>
+          <span>Quick<span class="text-primary-custom">Bite</span></span>
+        </a>
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <a class="nav-icon-btn d-lg-none" href="menu.html" aria-label="Search food">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <a class="cart-button" href="cart.html" aria-label="Open cart">
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+          </a>
+          <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item d-lg-none"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item d-lg-none"><a class="nav-link" href="cart.html">Cart</a></li>
+          </ul>
+          <div class="d-flex flex-column flex-lg-row gap-2 pb-3 pb-lg-0">
+            <a class="btn btn-light d-none d-lg-inline-flex align-items-center justify-content-center" href="menu.html">
+              <i class="bi bi-search me-2" aria-hidden="true"></i>Search
+            </a>
+            <a class="btn btn-outline-primary-custom" href="login.html">
+              <i class="bi bi-person me-1" aria-hidden="true"></i> Login
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section overflow-hidden">
+      <div class="container py-5 py-lg-6">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 text-center text-lg-start fade-up">
+            <span class="eyebrow"><i class="bi bi-lightning-charge-fill me-1" aria-hidden="true"></i> Fresh Food. Fast Delivery.</span>
+            <h1 class="display-4 fw-bold mt-3 mb-3">Delicious food delivered to your door</h1>
+            <p class="hero-copy lead mb-4 mx-auto mx-lg-0">Order fresh meals from your favourite categories and enjoy fast, reliable delivery—whenever hunger calls.</p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+              <a class="btn btn-primary-custom btn-lg px-4" href="menu.html">Order Now <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+              <a class="btn btn-outline-dark btn-lg px-4" href="#popular-dishes">View Popular Dishes</a>
+            </div>
+            <div class="hero-trust d-flex flex-wrap justify-content-center justify-content-lg-start gap-4 mt-4">
+              <span><i class="bi bi-check-circle-fill" aria-hidden="true"></i> No minimum order</span>
+              <span><i class="bi bi-star-fill" aria-hidden="true"></i> 4.8 customer rating</span>
+            </div>
+          </div>
+          <div class="col-lg-6 fade-up">
+            <div class="hero-image-wrap position-relative mx-auto">
+              <div class="hero-shape" aria-hidden="true"></div>
+              <img class="hero-image img-fluid" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Colourful bowl of fresh vegetables, rice and grilled food" width="1000" height="800">
+              <div class="floating-card rating-card shadow-sm">
+                <span class="icon-circle"><i class="bi bi-star-fill" aria-hidden="true"></i></span>
+                <span><strong>4.8/5</strong><small>Happy foodies</small></span>
+              </div>
+              <div class="floating-card delivery-card shadow-sm">
+                <span class="icon-circle green"><i class="bi bi-clock-fill" aria-hidden="true"></i></span>
+                <span><strong>30 min</strong><small>Average delivery</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white" id="categories">
+      <div class="container">
+        <div class="section-heading text-center fade-up">
+          <span class="eyebrow">Something for everyone</span>
+          <h2 class="mt-2">Explore food categories</h2>
+          <p>From comfort classics to lighter bites, find exactly what you feel like eating.</p>
+        </div>
+        <div class="row g-3 g-md-4 mt-2">
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Pizza">
+              <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=500&q=80" alt="Freshly baked pizza" loading="lazy" width="500" height="500">
+              <span>Pizza</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Burgers">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Classic cheeseburger" loading="lazy" width="500" height="500">
+              <span>Burgers</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Indian">
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=500&q=80" alt="Indian curry with naan" loading="lazy" width="500" height="500">
+              <span>Indian Food</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Chinese">
+              <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=500&q=80" alt="Chinese dumplings" loading="lazy" width="500" height="500">
+              <span>Chinese Food</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Pasta">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=500&q=80" alt="Creamy pasta with herbs" loading="lazy" width="500" height="500">
+              <span>Pasta</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Desserts">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=80" alt="Assorted sweet doughnuts" loading="lazy" width="500" height="500">
+              <span>Desserts</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Drinks">
+              <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=500&q=80" alt="Refreshing citrus drinks" loading="lazy" width="500" height="500">
+              <span>Beverages</span>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 col-lg-3 fade-up">
+            <a class="category-card" href="menu.html?category=Healthy">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=80" alt="Healthy vegetable salad" loading="lazy" width="500" height="500">
+              <span>Healthy Food</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding popular-section" id="popular-dishes">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4 fade-up">
+          <div class="section-heading text-center text-md-start mb-0">
+            <span class="eyebrow">Loved by our customers</span>
+            <h2 class="mt-2">Popular dishes</h2>
+            <p class="mb-0">The most-ordered favourites on QuickBite this week.</p>
+          </div>
+          <a class="view-all-link align-self-center align-self-md-auto" href="menu.html">View full menu <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Margherita pizza with basil" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Pizza</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.7</span></div><h3 class="h5 card-title mt-2">Margherita Pizza</h3><p class="card-text">Classic tomato, mozzarella and fragrant basil.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹249</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="1" data-name="Margherita Pizza" data-price="249" data-image="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Loaded paneer burger" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Burgers</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.6</span></div><h3 class="h5 card-title mt-2">Spicy Paneer Burger</h3><p class="card-text">Crispy paneer, fresh lettuce and spicy sauce.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹199</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="2" data-name="Spicy Paneer Burger" data-price="199" data-image="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Creamy butter chicken curry" loading="lazy"><span class="food-badge non-veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Non-veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Indian</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.9</span></div><h3 class="h5 card-title mt-2">Butter Chicken</h3><p class="card-text">Tender chicken in a rich, buttery tomato gravy.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹349</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="3" data-name="Butter Chicken" data-price="349" data-image="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Vegetable hakka noodles" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Chinese</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.5</span></div><h3 class="h5 card-title mt-2">Veg Hakka Noodles</h3><p class="card-text">Wok-tossed noodles with crunchy garden vegetables.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹219</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="4" data-name="Veg Hakka Noodles" data-price="219" data-image="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Creamy penne pasta" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Pasta</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.6</span></div><h3 class="h5 card-title mt-2">Creamy Alfredo Pasta</h3><p class="card-text">Silky white sauce, parmesan and Italian herbs.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹279</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="5" data-name="Creamy Alfredo Pasta" data-price="279" data-image="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Chocolate truffle cake slice" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Desserts</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.8</span></div><h3 class="h5 card-title mt-2">Chocolate Truffle Cake</h3><p class="card-text">Decadent chocolate cake with a smooth ganache.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹179</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="6" data-name="Chocolate Truffle Cake" data-price="179" data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Fresh mango smoothie" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Beverages</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.4</span></div><h3 class="h5 card-title mt-2">Mango Smoothie</h3><p class="card-text">Ripe mango blended with yoghurt and a hint of honey.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹149</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="7" data-name="Mango Smoothie" data-price="149" data-image="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 fade-up">
+            <article class="card food-card h-100 border-0 shadow-sm">
+              <div class="food-image-wrap"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Healthy quinoa power bowl" loading="lazy"><span class="food-badge veg"><i class="bi bi-circle-fill" aria-hidden="true"></i> Veg</span></div>
+              <div class="card-body d-flex flex-column"><div class="d-flex justify-content-between gap-2"><span class="food-category">Healthy</span><span class="rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4.7</span></div><h3 class="h5 card-title mt-2">Quinoa Power Bowl</h3><p class="card-text">Quinoa, roasted vegetables and a zesty dressing.</p><div class="mt-auto"><div class="d-flex justify-content-between align-items-center mb-3"><span class="price">₹299</span></div><button class="btn btn-primary-custom w-100 add-to-cart" data-id="8" data-name="Quinoa Power Bowl" data-price="299" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=300&q=75"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart</button></div></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer pt-5">
+    <div class="container">
+      <div class="row g-4 g-lg-5 pb-4">
+        <div class="col-12 col-lg-4">
+          <a class="footer-brand d-inline-flex align-items-center gap-2 mb-3" href="index.html"><span class="brand-mark"><i class="bi bi-fork-knife" aria-hidden="true"></i></span><span>Quick<span>Bite</span></span></a>
+          <p class="footer-description">Fresh, flavourful meals delivered fast. QuickBite makes everyday ordering simple, dependable and delicious.</p>
+          <div class="social-links d-flex gap-2">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="QuickBite on Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="QuickBite on Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="QuickBite on Twitter"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="QuickBite on YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 ms-lg-auto"><h2 class="footer-title">Quick Links</h2><ul class="footer-links list-unstyled"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html">Contact</a></li><li><a href="login.html">Login</a></li></ul></div>
+        <div class="col-6 col-md-4 col-lg-2"><h2 class="footer-title">Categories</h2><ul class="footer-links list-unstyled"><li><a href="menu.html?category=Pizza">Pizza</a></li><li><a href="menu.html?category=Burgers">Burgers</a></li><li><a href="menu.html?category=Indian">Indian</a></li><li><a href="menu.html?category=Healthy">Healthy Food</a></li></ul></div>
+        <div class="col-12 col-md-4 col-lg-3"><h2 class="footer-title">Contact</h2><ul class="footer-contact list-unstyled"><li><i class="bi bi-geo-alt" aria-hidden="true"></i><span>24 Food Street, Bengaluru, India</span></li><li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+919876543210">+91 98765 43210</a></li><li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:hello@quickbite.demo">hello@quickbite.demo</a></li></ul></div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 py-3"><p class="mb-0">&copy; <span id="currentYear"></span> QuickBite. Frontend demonstration project.</p><a href="cart.html">View Cart</a></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast border-0 shadow" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span id="toastMessage">Item added to cart.</span><button type="button" class="btn-close ms-auto" data-bs-dismiss="toast" aria-label="Close"></button></div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/common.js"></script>
+</body>
+</html>
